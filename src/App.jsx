@@ -1001,11 +1001,7 @@ export default function App() {
         <div className="bg-white">
           <div className="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-3">
-              <img src="/favicon.svg" alt="MemorialPrint" className="w-11 h-11 rounded-full shadow" />
-              <div>
-                <p className="font-display font-semibold text-3xl leading-none text-slate-800">MemorialPrint</p>
-                <p className="text-slate-500 text-sm mt-1">Add the pieces that made them who they were.</p>
-              </div>
+              <img src="/logo.jpg" alt="MemorialPrint — Because love never ends" className="h-16 md:h-20 w-auto rounded-lg shadow" />
             </div>
             <div className="flex items-center gap-3">
               {premium ? (
@@ -1397,7 +1393,7 @@ export default function App() {
       </main>
 
       <footer className="text-center text-xs text-slate-500 pb-8 px-4">
-        MemorialPrint · Add the pieces that made them who they were. · Your photo never leaves your device.
+        MemorialPrint · Because love never ends · Your photo never leaves your device.
         <span className="block mt-1">Element images: photographs, photorealistic images, and original drawings — credits in ATTRIBUTION.md.</span>
       </footer>
     </div>
