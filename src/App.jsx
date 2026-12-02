@@ -106,6 +106,31 @@ const ELEMENTS = {
   prayingAngelClouds: { name: 'Praying Angel in the Clouds', src: '/elements/praying-angel-clouds.jpg', premium: true, mask: null },
   crossClouds: { name: 'Cross in the Clouds', src: '/elements/cross-clouds.jpg', premium: true, mask: null },
   cherubBlankScroll: { name: 'Cherub & Blank Scroll', src: '/elements/cherub-blank-scroll.jpg', premium: true, mask: null },
+  // Paul's three pencil-style sheets (2026-12-01) — cut into individual
+  // elements, staged locally only. NOT cleared for live use yet: Paul said
+  // "These can all be used" but has not answered whether he drew or
+  // generated them. Do not publish until he confirms draw-or-generate.
+  sheetCherub: { name: 'Cherub in Prayer', src: '/elements/sheet-cherub.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetRoses: { name: 'Roses', src: '/elements/sheet-roses.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetDove: { name: 'Dove with Olive Branch', src: '/elements/sheet-dove.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetCross: { name: 'Ornate Cross', src: '/elements/sheet-cross.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetWings: { name: 'Pair of Angel Wings', src: '/elements/sheet-wings.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetPrayingHands: { name: 'Praying Hands', src: '/elements/sheet-praying-hands.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetCandle: { name: 'Candle with Lily', src: '/elements/sheet-candle.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetHalo: { name: 'Halo', src: '/elements/sheet-halo.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetClouds: { name: 'Clouds', src: '/elements/sheet-clouds.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetRibbon: { name: 'Remembrance Ribbon', src: '/elements/sheet-ribbon.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetAngel: { name: 'Angel', src: '/elements/sheet-angel.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetLily: { name: 'Lily', src: '/elements/sheet-lily.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetOliveBranch: { name: 'Olive Branch', src: '/elements/sheet-olive-branch.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetHeadstone: { name: 'Headstone', src: '/elements/sheet-headstone.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetBible: { name: 'Open Bible', src: '/elements/sheet-bible.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetHandsLily: { name: 'Hands Holding Lily', src: '/elements/sheet-hands-lily.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetWillow: { name: 'Willow Branch', src: '/elements/sheet-willow.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetLantern: { name: 'Lantern', src: '/elements/sheet-lantern.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetFeather: { name: 'Feather', src: '/elements/sheet-feather.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetChurchWindow: { name: 'Church Window', src: '/elements/sheet-church-window.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  sheetAngelHeadstone: { name: 'Angel at Headstone', src: '/elements/sheet-angel-headstone.jpg', premium: true, mask: null },
 }
 
 const OUTPUTS = {
@@ -1271,7 +1296,7 @@ export default function App() {
               ))}
             </div>
             <p className="text-xs text-slate-500 mt-2">
-              {premium ? 'Up to 4 pieces on a canvas.' : 'Free adds up to 2 pieces. Premium unlocks all 41.'}
+              {premium ? 'Up to 4 pieces on a canvas.' : 'Free adds up to 2 pieces. Premium unlocks all 74.'}
               {selected && selected.kind === 'text' ? (
                 <span className="block mt-2">
                   Selected: <b>Ribbon words</b> <span className="font-normal text-slate-500">· drag them anywhere — on the ribbon or anywhere on the design</span>
@@ -1373,7 +1398,7 @@ export default function App() {
               <div className="border-2 border-amber-600 bg-amber-50 rounded-xl p-3">
                 <p className="font-bold">Premium · {PREMIUM_PRICE}</p>
                 <ul className="mt-1 space-y-1 text-slate-600">
-                  <li>✓ All 41 elements</li>
+                  <li>✓ All 74 elements</li>
                   <li>✓ All 5 fonts &amp; backgrounds</li>
                   <li>✓ Program, invitation, keepsakes</li>
                   <li>✓ T-shirt design file</li>
