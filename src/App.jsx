@@ -115,6 +115,8 @@ const ELEMENTS = {
   sheetDove: { name: 'Dove with Olive Branch', src: '/elements/sheet-dove.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
   sheetCross: { name: 'Ornate Cross', src: '/elements/sheet-cross.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
   sheetWings: { name: 'Pair of Angel Wings', src: '/elements/sheet-wings.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
+  crucifixWithCandles: { name: 'Crucifix with Candles', src: '/elements/crucifix-with-candles.png', premium: true, mask: null },
+  becauseLoveNeverDiesHeart: { name: 'Because Love Never Dies Heart', src: '/elements/because-love-never-dies-heart.png', premium: true, mask: null },
   sheetPrayingHands: { name: 'Praying Hands', src: '/elements/sheet-praying-hands.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
   sheetCandle: { name: 'Candle with Lily', src: '/elements/sheet-candle.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
   sheetHalo: { name: 'Halo', src: '/elements/sheet-halo.jpg', premium: true, mask: { type: 'light', lo: 0.75, hi: 0.92 } },
@@ -1296,7 +1298,7 @@ export default function App() {
               ))}
             </div>
             <p className="text-xs text-slate-500 mt-2">
-              {premium ? 'Up to 4 pieces on a canvas.' : 'Free adds up to 2 pieces. Premium unlocks all 74.'}
+              {premium ? 'Up to 4 pieces on a canvas.' : 'Free adds up to 2 pieces. Premium unlocks all 76.'}
               {selected && selected.kind === 'text' ? (
                 <span className="block mt-2">
                   Selected: <b>Ribbon words</b> <span className="font-normal text-slate-500">· drag them anywhere — on the ribbon or anywhere on the design</span>
@@ -1398,7 +1400,7 @@ export default function App() {
               <div className="border-2 border-amber-600 bg-amber-50 rounded-xl p-3">
                 <p className="font-bold">Premium · {PREMIUM_PRICE}</p>
                 <ul className="mt-1 space-y-1 text-slate-600">
-                  <li>✓ All 74 elements</li>
+                  <li>✓ All 76 elements</li>
                   <li>✓ All 5 fonts &amp; backgrounds</li>
                   <li>✓ Program, invitation, keepsakes</li>
                   <li>✓ T-shirt design file</li>
